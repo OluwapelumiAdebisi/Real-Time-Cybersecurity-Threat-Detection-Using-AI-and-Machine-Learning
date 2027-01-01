@@ -38,7 +38,7 @@ optional stretch source for cross-dataset validation.
 ## Repo structure
 
 ```
-ids-project/
+Real-Time-Cybersecurity-Threat-Detection-Using-AI-and-Machine-Learning/
 ├── data/
 │   ├── raw/          # original dataset CSVs (gitignored — never committed)
 │   └── processed/    # cleaned / sampled data produced by the pipeline

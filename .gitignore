@@ -27,6 +27,14 @@ env/
 # Results are kept, but ignore scratch
 results/scratch/
 
+# Allow result evidence (figures, metrics, attribution CSVs) under results/ to be
+# committed, overriding the broad *.csv / data rules above. Raw datasets stay ignored
+# because they live under data/raw and data/processed, not results/.
+!results/
+!results/*.csv
+!results/*.png
+!results/*.txt
+
 processed_data.zip
 processed_data/
 *.Rhistory

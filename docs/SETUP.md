@@ -15,11 +15,11 @@ Kaggle hosts the dataset *and* gives you a free GPU, so there is no download.
    (title: "IDS 2018 Intrusion CSVs (CSE-CIC-IDS2018)") → **Add**.
    It mounts read-only at `/kaggle/input/ids-intrusion-csv/`.
 3. Turn on the GPU: **Settings → Accelerator → GPU** (for the LSTM stage later).
-4. Upload the project code (the `src/` folder and `config.yaml`), or clone your
+4. Upload the project code (the `src/` folder and `config.yaml`), or clone the
    GitHub repo in the first cell:
    ```python
-   !git clone https://github.com/<your-username>/ids-project.git
-   %cd ids-project
+   !git clone https://github.com/OluwapelumiAdebisi/Real-Time-Cybersecurity-Threat-Detection-Using-AI-and-Machine-Learning.git
+   %cd Real-Time-Cybersecurity-Threat-Detection-Using-AI-and-Machine-Learning
    ```
 5. Inspect the data straight from the mount:
    ```python
@@ -41,10 +41,10 @@ Use this if you prefer Colab. You pull the dataset in with your Kaggle token.
    files.upload()                       # choose kaggle.json
    !mkdir -p ~/.kaggle && cp kaggle.json ~/.kaggle/ && chmod 600 ~/.kaggle/kaggle.json
    ```
-4. Get the project code (clone your repo, or upload `src/` + `config.yaml`):
+4. Get the project code (clone the repo, or upload `src/` + `config.yaml`):
    ```python
-   !git clone https://github.com/<your-username>/ids-project.git
-   %cd ids-project
+   !git clone https://github.com/OluwapelumiAdebisi/Real-Time-Cybersecurity-Threat-Detection-Using-AI-and-Machine-Learning.git
+   %cd Real-Time-Cybersecurity-Threat-Detection-Using-AI-and-Machine-Learning
    !pip install -q -r requirements.txt
    ```
 5. Download the data, then inspect it:

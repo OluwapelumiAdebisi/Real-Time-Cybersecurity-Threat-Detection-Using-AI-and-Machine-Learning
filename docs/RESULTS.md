@@ -271,3 +271,59 @@ independent methods agreeing on which features matter, which strengthens both.
 | O5 Latency / feature selection | ✓ — **H2 supported** |
 
 **Both hypotheses supported.** Remaining work: dissertation write-up.
+
+---
+
+## 6. H1 formal statistical test — 2 Dec 2026
+
+5-fold cross-validated comparison of LSTM-AE vs Isolation Forest F1 on evaluation
+sets that include the held-out zero-day (web-attack) flows (`src/stat_test_h1.py`).
+
+| Fold | Isolation Forest F1 | LSTM-AE F1 |
+|---|---|---|
+| 1 | 0.1597 | 0.3667 |
+| 2 | 0.1676 | 0.3814 |
+| 3 | 0.1677 | 0.4244 |
+| 4 | 0.1913 | 0.4121 |
+| 5 | 0.1737 | 0.3591 |
+| **Mean ± SD** | **0.172 ± 0.012** | **0.389 ± 0.028** |
+
+- **Paired t-test (one-sided, LSTM > IF): t = 18.66, p = 0.00002** → highly significant.
+- Wilcoxon signed-rank (one-sided): W = 15.0, p = 0.031 (floors at this value for n=5;
+  corroborates at α=0.05). **Report the t-test as primary.**
+- LSTM-AE beat Isolation Forest in **every fold** with low variance.
+
+**H1 FORMALLY SUPPORTED:** the LSTM-Autoencoder achieves a statistically
+significantly higher F1 on zero-day traffic than the Isolation Forest baseline
+(paired t-test, t = 18.66, p < 0.001).
+
+## 7. Batch-size latency profiling (Figure 2) — 2 Dec 2026
+
+Per-sample LSTM-AE inference latency across batch sizes on Kaggle Tesla T4 GPU and
+CPU (`src/batch_latency.py`).
+
+| Batch | GPU ms/sample | CPU ms/sample |
+|---|---|---|
+| 1 | 2.657 | 3.105 |
+| 16 | 0.185 | 0.241 |
+| 64 | 0.053 | 0.067 |
+| 256 | 0.021 | 0.025 |
+
+**Honest framing (important):**
+- Per-sample latency is **sub-millisecond for batched inference (batch ≥ 16)**,
+  reaching **~0.02 ms/sample at batch 256**.
+- **Single-sample (batch = 1) inference is ~2.7 ms (GPU) / ~3.1 ms (CPU)** — above
+  1 ms — because per-call framework overhead dominates at batch size 1.
+- **Operational insight:** a real-time IDS should process flows in small batches;
+  under realistic batched deployment the sub-millisecond target is comfortably met.
+  GPU and CPU are close because the model is small; the overhead, not compute, is
+  the bottleneck at low batch sizes.
+
+This refines the H2 story: feature selection (§5) reduces dimensionality and
+latency, and batching meets the sub-ms real-time target — reported together and
+honestly rather than as a blanket "always sub-ms" claim.
+
+---
+
+*Status: all experiments complete. H1 formally supported (p<0.001). H2 supported
+with honest batched-latency framing. Ready for the 8-page IEEE paper write-up.*
