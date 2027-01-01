@@ -1,0 +1,79 @@
+====================================================================
+5-FOLD CV: 3 MODELS x (SEEN vs ZERO-DAY), WITH CONFUSION MATRICES
+====================================================================
+CV pool (173710, 77) | zero-day (867, 77)
+
+--- Fold 1 ---
+  fold 1 done
+
+--- Fold 2 ---
+  fold 2 done
+
+--- Fold 3 ---
+  fold 3 done
+
+--- Fold 4 ---
+  fold 4 done
+
+--- Fold 5 ---
+  fold 5 done
+
+====================================================================
+MODEL: ISOLATION FOREST
+====================================================================
+  [seen]  (mean +/- std over 5 folds)
+      precision  0.090 +/- 0.009
+      recall     0.186 +/- 0.021
+      f1         0.121 +/- 0.013
+      fpr        0.320 +/- 0.003
+      auc        0.391 +/- 0.015
+      confusion [[TN 101035, FP 47450], [FN 20544, TP 4681]]
+  [zero_day]  (mean +/- std over 5 folds)
+      precision  1.000 +/- 0.000
+      recall     0.592 +/- 0.008
+      f1         0.744 +/- 0.006
+      fpr        0.000 +/- 0.000
+      confusion [[TN 0, FP 0], [FN 1767, TP 2568]]
+
+====================================================================
+MODEL: DENSE AE
+====================================================================
+  [seen]  (mean +/- std over 5 folds)
+      precision  0.458 +/- 0.035
+      recall     0.505 +/- 0.077
+      f1         0.480 +/- 0.054
+      fpr        0.101 +/- 0.002
+      auc        0.833 +/- 0.012
+      confusion [[TN 133538, FP 14947], [FN 12485, TP 12740]]
+  [zero_day]  (mean +/- std over 5 folds)
+      precision  1.000 +/- 0.000
+      recall     0.510 +/- 0.040
+      f1         0.675 +/- 0.035
+      fpr        0.000 +/- 0.000
+      confusion [[TN 0, FP 0], [FN 2125, TP 2210]]
+
+====================================================================
+MODEL: LSTM AE
+====================================================================
+  [seen]  (mean +/- std over 5 folds)
+      precision  0.575 +/- 0.038
+      recall     0.231 +/- 0.033
+      f1         0.329 +/- 0.040
+      fpr        0.101 +/- 0.006
+      auc        0.721 +/- 0.010
+      confusion [[TN 32506, FP 3666], [FN 16720, TP 5008]]
+  [zero_day]  (mean +/- std over 5 folds)
+      precision  1.000 +/- 0.000
+      recall     0.914 +/- 0.005
+      f1         0.955 +/- 0.003
+      fpr        0.000 +/- 0.000
+      confusion [[TN 0, FP 0], [FN 124, TP 1321]]
+
+====================================================================
+HYPOTHESIS H1 (zero-day F1): LSTM-AE vs baselines
+====================================================================
+  LSTM-AE (0.955) vs isolation_forest (0.744): t=101.098, p(one-sided)=0.00000  -> SIGNIFICANT
+  LSTM-AE (0.955) vs dense_ae (0.675): t=17.752, p(one-sided)=0.00003  -> SIGNIFICANT
+
+Saved: results/cv_full_results.json, results/cv_full_report.txt
+====================================================================

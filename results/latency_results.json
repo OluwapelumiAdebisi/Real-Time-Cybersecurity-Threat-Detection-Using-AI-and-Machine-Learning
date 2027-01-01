@@ -1,0 +1,65 @@
+{
+  "full_feature": {
+    "latency_ms": 0.054678376986019545,
+    "recall": 0.6331020812685828
+  },
+  "sweep": [
+    {
+      "k": 10,
+      "latency_ms": 0.05416581066742743,
+      "recall": 0.16987115956392468,
+      "recall_drop_pp": 46.32309217046581,
+      "under_1ms": true,
+      "h2_holds": false
+    },
+    {
+      "k": 20,
+      "latency_ms": 0.05432994767425592,
+      "recall": 0.664420218037661,
+      "recall_drop_pp": -3.131813676907824,
+      "under_1ms": true,
+      "h2_holds": true
+    },
+    {
+      "k": 30,
+      "latency_ms": 0.05504040786429573,
+      "recall": 0.4977205153617443,
+      "recall_drop_pp": 13.538156590683853,
+      "under_1ms": true,
+      "h2_holds": false
+    },
+    {
+      "k": 40,
+      "latency_ms": 0.055253500903004786,
+      "recall": 0.6907829534192269,
+      "recall_drop_pp": -5.76808721506441,
+      "under_1ms": true,
+      "h2_holds": true
+    },
+    {
+      "k": 77,
+      "latency_ms": 0.05579019318891858,
+      "recall": 0.6348860257680872,
+      "recall_drop_pp": -0.1783944499504364,
+      "under_1ms": true,
+      "h2_holds": true
+    }
+  ],
+  "top_features": [
+    "Init Fwd Win Byts",
+    "Fwd IAT Max",
+    "Subflow Fwd Byts",
+    "Flow Duration",
+    "Fwd IAT Tot",
+    "TotLen Fwd Pkts",
+    "Flow IAT Mean",
+    "Flow IAT Max",
+    "Fwd Pkts/s",
+    "Flow IAT Min",
+    "Fwd Seg Size Avg",
+    "Fwd IAT Mean",
+    "Fwd IAT Min",
+    "Fwd Pkt Len Mean",
+    "Flow Pkts/s"
+  ]
+}

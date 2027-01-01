@@ -1,0 +1,33 @@
+============================================================
+BASELINE MODELS — Isolation Forest & Dense Autoencoder
+============================================================
+Loaded: train (138968, 77), test (34742, 77), zero-day (867, 77)
+Train attack rate: 0.145 | IF contamination: 0.145
+
+============================================================
+MODEL 1 — ISOLATION FOREST
+============================================================
+  fit: 2.0s | inference: 0.0091 ms/sample
+  TEST  precision 0.051  recall 0.050  F1 0.050  FPR 0.160  AUC 0.39374164359001795
+  ZERO-DAY detection rate (recall on unseen web attacks): 0.483
+
+============================================================
+MODEL 2 — DENSE AUTOENCODER (trained on BENIGN only)
+============================================================
+  training on 118,788 benign flows (of 138,968)
+  fit: 37.7s | anomaly threshold (95th pct benign): 0.03686
+  inference: 0.0742 ms/sample
+  TEST  precision 0.478  recall 0.267  F1 0.342  FPR 0.050  AUC 0.8256711551119561
+  ZERO-DAY detection rate (recall on unseen web attacks): 0.469
+  figure saved: results/autoencoder_recon_error.png
+
+============================================================
+SUMMARY  (higher is better except FPR)
+============================================================
+  model                    F1  recall    FPR  zero-day  ms/sample
+  isolation_forest      0.050   0.050  0.160     0.483     0.0091
+  autoencoder           0.342   0.267  0.050     0.469     0.0742
+
+Results: results/baseline_results.json
+Report:  results/baseline_report.txt
+============================================================

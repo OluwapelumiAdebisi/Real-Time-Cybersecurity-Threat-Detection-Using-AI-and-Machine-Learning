@@ -1,0 +1,36 @@
+============================================================
+LATENCY PROFILING + FEATURE SELECTION (H2)
+============================================================
+H2: tree-based feature selection -> latency < 1 ms AND recall drop <= 2%
+
+[1] Tree-based feature ranking (RandomForest gain)
+  Top 10 features by gain:
+    Init Fwd Win Byts                   0.0582
+    Fwd IAT Max                         0.0407
+    Subflow Fwd Byts                    0.0385
+    Flow Duration                       0.0381
+    Fwd IAT Tot                         0.0376
+    TotLen Fwd Pkts                     0.0370
+    Flow IAT Mean                       0.0364
+    Flow IAT Max                        0.0364
+    Fwd Pkts/s                          0.0361
+    Flow IAT Min                        0.0336
+
+[2] Full-feature model (all 77 features)
+  latency 0.0547 ms/sample | recall 0.633
+
+[3] Feature-selection sweep
+     K  latency_ms  recall  rec_drop_pp  <1ms?   H2?
+    10      0.0542   0.170        46.32    yes    no
+    20      0.0543   0.664        -3.13    yes   YES
+    30      0.0550   0.498        13.54    yes    no
+    40      0.0553   0.691        -5.77    yes   YES
+    77      0.0558   0.635        -0.18    yes   YES
+
+============================================================
+H2 VERDICT
+============================================================
+  H2 SUPPORTED: with K=20 features, latency 0.0543 ms (<1ms) and recall drop -3.13pp (<=2pp).
+
+  Saved: results/latency_results.json, results/latency_vs_features.png
+============================================================

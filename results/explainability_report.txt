@@ -1,0 +1,44 @@
+============================================================
+EXPLAINABILITY — threat attribution for flagged flows
+============================================================
+Autoencoder trained on 118,788 benign flows | 77 features
+Flagged attack flows available to explain: 2,478
+
+------------------------------------------------------------
+[1] RECONSTRUCTION-ERROR FEATURE RANKING
+------------------------------------------------------------
+Top 10 features driving anomalies (across flagged flows):
+    Subflow Fwd Pkts                    mean recon-error 22.0259
+    Fwd Header Len                      mean recon-error 21.7344
+    Tot Fwd Pkts                        mean recon-error 21.2194
+    TotLen Fwd Pkts                     mean recon-error 20.7325
+    Subflow Fwd Byts                    mean recon-error 20.6851
+    Fwd Act Data Pkts                   mean recon-error 20.6526
+    Flow Byts/s                         mean recon-error 13.0573
+    Bwd Pkts/s                          mean recon-error 6.6168
+    Fwd Pkt Len Mean                    mean recon-error 2.4962
+    Fwd Pkt Len Max                     mean recon-error 2.3317
+Per-flow top-3 attribution saved: results/explain_feature_ranking.csv
+Global importance figure: results/explain_global_importance.png
+
+------------------------------------------------------------
+[2] SHAP ATTRIBUTION
+------------------------------------------------------------
+SHAP summary figure: results/shap_summary.png
+Top 10 features by mean |SHAP value|:
+    Fwd Seg Size Min                    0.0231
+    Init Fwd Win Byts                   0.0071
+    Bwd IAT Mean                        0.0065
+    Bwd IAT Std                         0.0062
+    Bwd Pkt Len Min                     0.0061
+    ACK Flag Cnt                        0.0057
+    RST Flag Cnt                        0.0055
+    PSH Flag Cnt                        0.0055
+    Fwd IAT Std                         0.0050
+    URG Flag Cnt                        0.0049
+
+============================================================
+Explainability complete. An analyst can read, per flagged flow, the
+features most responsible — turning an opaque score into an attack
+attribution (e.g. abnormal packet length / port behaviour).
+============================================================

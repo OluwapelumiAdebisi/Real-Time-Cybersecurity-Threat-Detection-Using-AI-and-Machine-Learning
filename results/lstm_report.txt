@@ -1,0 +1,26 @@
+============================================================
+LSTM-AUTOENCODER — zero-day intrusion detection
+============================================================
+Loaded train (138968, 77), test (34742, 77), zero-day (867, 77) | seq_len=10
+Sequences: train(benign) (11878, 10, 77), test (3474, 10, 77), zero-day (86, 10, 77)
+Test window attack rate: 0.796 | zero-day windows all-attack: True
+Model params: 86,925
+Trained in 30.8s on 11,878 benign sequences
+Anomaly threshold (90th pct benign): 0.728521
+
+------------------------------------------------------------
+  TEST   precision 0.756  recall 0.080  F1 0.144  FPR 0.100  AUC 0.4713204325322418
+  ZERO-DAY detection rate (unseen web attacks): 0.698
+  inference: 0.1395 ms/sequence  (~0.0140 ms/flow)
+  figure: results/lstm_recon_error.png
+
+============================================================
+COMPARISON TO TUNED BASELINE (H1)
+============================================================
+  model                            F1  zero-day    FPR
+  Dense AE (baseline best)      0.568     0.480  0.100
+  LSTM-AE (this run)            0.144     0.698  0.100
+  Beats baseline F1? no   Beats baseline zero-day? YES
+
+  Saved: results/lstm_results.json, results/lstm_report.txt
+============================================================

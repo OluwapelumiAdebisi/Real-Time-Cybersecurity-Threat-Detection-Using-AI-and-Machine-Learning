@@ -1,0 +1,55 @@
+======================================================================
+CSE-CIC-IDS2018  —  PREPROCESSING REPORT  (memory-safe streaming)
+======================================================================
+Raw dir: /kaggle/input/datasets/solarmainframe/ids-intrusion-csv
+Seed: 42 | chunksize: 250,000 | target ~200,000 rows
+Zero-day hold-out families: ['Brute Force -Web', 'Brute Force -XSS', 'SQL Injection']
+
+[1] COUNTING ROWS (10 files)
+----------------------------------------------------------------------
+    02-14-2018.csv          1,048,575 rows
+    02-15-2018.csv          1,048,575 rows
+    02-16-2018.csv          1,048,575 rows
+    02-20-2018.csv          7,948,748 rows
+    02-21-2018.csv          1,048,575 rows
+    02-22-2018.csv          1,048,575 rows
+    02-23-2018.csv          1,048,575 rows
+    02-28-2018.csv            613,104 rows
+    03-01-2018.csv            331,125 rows
+    03-02-2018.csv          1,048,575 rows
+    TOTAL                  16,233,002 rows
+    Sampling fraction for non-zero-day rows: 0.0123
+
+[2] STREAMING + CLEANING (chunksize 250,000)
+----------------------------------------------------------------------
+    02-14-2018.csv       kept    12,926 rows
+    02-15-2018.csv       kept    12,744 rows
+    02-16-2018.csv       kept    13,008 rows
+    02-20-2018.csv       kept    97,948 rows
+    02-21-2018.csv       kept    12,978 rows
+    02-22-2018.csv       kept    13,049 rows
+    02-23-2018.csv       kept    13,528 rows
+    02-28-2018.csv       kept     7,661 rows
+    03-01-2018.csv       kept     4,023 rows
+    03-02-2018.csv       kept    12,811 rows
+
+    Collected sample: 200,676 rows x 77 features
+    Leakage columns dropped: ['Dst IP', 'Dst Port', 'Flow ID', 'Src IP', 'Src Port', 'Timestamp']
+[3] Dropped 26,099 duplicates -> 174,577 rows
+[4] Imputed NaNs in 279 rows with column medians
+
+[5] Zero-day hold-out: 867 rows set aside
+    Remaining for train/test: 173,710 rows
+[6] Split: train 138,968 | test 34,742
+[7] Scaled (StandardScaler fit on train only — no leakage)
+
+[8] SAVED TO /kaggle/working/repo/data/processed
+----------------------------------------------------------------------
+    train        138,968 rows  |  benign  118,788  attack   20,180
+    test          34,742 rows  |  benign   29,697  attack    5,045
+    zero-day         867 rows  |  benign        0  attack      867
+    features: 77
+
+    Autoencoders: train on benign rows only (y_train.binary_label == 0).
+    Report: /kaggle/working/repo/results/preprocessing_report.txt
+======================================================================
