@@ -1,0 +1,201 @@
+flow_index,anomaly_score,top_feature_1,top_feature_2,top_feature_3
+6,0.04292241483926773,ACK Flag Cnt,PSH Flag Cnt,Init Fwd Win Byts
+8,0.056773241609334946,Fwd Seg Size Min,Fwd Pkt Len Max,Bwd Pkt Len Max
+11,0.017699353396892548,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+14,0.018765494227409363,Flow Byts/s,Bwd Pkt Len Max,Bwd Pkt Len Std
+40,0.01930985413491726,ECE Flag Cnt,Flow Byts/s,Bwd Pkt Len Max
+46,0.016733674332499504,Bwd Pkt Len Max,Bwd Pkt Len Std,ECE Flag Cnt
+53,0.04840382933616638,Init Fwd Win Byts,ACK Flag Cnt,PSH Flag Cnt
+66,0.017658092081546783,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+98,0.01770733669400215,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+121,0.07718393951654434,Fwd Seg Size Min,Fwd IAT Std,Init Fwd Win Byts
+144,0.018615446984767914,Flow Byts/s,Bwd Pkt Len Max,Bwd Pkt Len Std
+146,0.01668449491262436,Bwd Pkt Len Max,ECE Flag Cnt,Bwd Pkt Len Std
+150,0.017677128314971924,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+155,0.05689056217670441,Fwd Seg Size Min,Fwd Pkt Len Max,Bwd Pkt Len Max
+180,0.20288801193237305,Init Bwd Win Byts,Bwd Pkt Len Std,Bwd IAT Min
+208,0.01767056994140148,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+213,0.017684735357761383,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+275,0.017680557444691658,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+287,0.01767791248857975,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+295,0.01768472231924534,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+296,0.01850668340921402,Bwd Pkt Len Max,Flow Byts/s,Bwd Pkt Len Std
+327,0.04862396419048309,ACK Flag Cnt,PSH Flag Cnt,Idle Mean
+344,0.018542258068919182,Bwd Pkt Len Max,Flow Byts/s,Bwd Pkt Len Std
+353,0.01763055846095085,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+366,0.04602237790822983,Init Fwd Win Byts,ACK Flag Cnt,PSH Flag Cnt
+389,0.01766476035118103,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+405,0.018618544563651085,Bwd Pkt Len Max,Flow Byts/s,Bwd Pkt Len Std
+410,0.05172937735915184,Init Fwd Win Byts,ACK Flag Cnt,PSH Flag Cnt
+449,0.019199522212147713,Bwd Pkt Len Max,Bwd Pkt Len Std,Flow Byts/s
+473,0.017681587487459183,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+492,0.0460616834461689,ACK Flag Cnt,PSH Flag Cnt,Init Fwd Win Byts
+499,0.017675496637821198,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+516,0.05194266140460968,ACK Flag Cnt,PSH Flag Cnt,Idle Mean
+536,0.05688675493001938,Fwd Seg Size Min,Fwd Pkt Len Max,Bwd Pkt Len Max
+541,0.05697162449359894,Fwd Seg Size Min,Fwd Pkt Len Max,Bwd Pkt Len Max
+543,0.017670918256044388,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+544,0.0701913982629776,Fwd Seg Size Min,Fwd IAT Std,Init Fwd Win Byts
+550,0.05634527653455734,Fwd Seg Size Min,Bwd Pkt Len Max,Fwd Pkt Len Max
+563,0.358210027217865,URG Flag Cnt,Init Bwd Win Byts,Fwd Seg Size Min
+565,0.017683805897831917,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+581,0.01768212392926216,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+583,0.044912129640579224,ACK Flag Cnt,PSH Flag Cnt,Init Fwd Win Byts
+586,0.017668740823864937,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+602,0.04983808845281601,ACK Flag Cnt,PSH Flag Cnt,Idle Mean
+608,0.040309809148311615,PSH Flag Cnt,Init Fwd Win Byts,Idle Mean
+615,0.5186085104942322,Bwd IAT Std,Init Fwd Win Byts,Active Min
+648,0.01769484207034111,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+659,0.05465736612677574,ACK Flag Cnt,PSH Flag Cnt,Idle Mean
+698,0.013761193491518497,Idle Mean,Idle Max,PSH Flag Cnt
+706,0.018564222380518913,PSH Flag Cnt,Fwd Seg Size Min,RST Flag Cnt
+708,0.05610639974474907,ACK Flag Cnt,PSH Flag Cnt,Idle Mean
+710,0.01767488569021225,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+720,0.051727283746004105,ACK Flag Cnt,PSH Flag Cnt,Idle Mean
+745,0.018867414444684982,Bwd Pkt Len Max,Flow Byts/s,Bwd Pkt Len Std
+764,0.017683539539575577,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+766,0.01766587421298027,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+772,0.017664048820734024,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+783,0.053685471415519714,ACK Flag Cnt,PSH Flag Cnt,Idle Mean
+787,0.01909252628684044,Flow Byts/s,ECE Flag Cnt,Bwd Pkt Len Max
+803,0.05157991498708725,Fwd Seg Size Min,Idle Std,Bwd IAT Min
+821,0.04253087565302849,Fwd Seg Size Min,Down/Up Ratio,Flow Byts/s
+823,0.0420018695294857,ACK Flag Cnt,Init Fwd Win Byts,PSH Flag Cnt
+845,0.01766946166753769,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+864,0.017680903896689415,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+868,0.017674613744020462,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+873,0.01767188310623169,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+878,0.3937099874019623,URG Flag Cnt,Init Bwd Win Byts,Fwd Seg Size Min
+898,0.01768079586327076,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+915,1.9079927206039429,RST Flag Cnt,ECE Flag Cnt,Down/Up Ratio
+926,0.017677627503871918,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+933,0.017673294991254807,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+940,0.01768467202782631,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+946,0.07562458515167236,Fwd Seg Size Min,Fwd IAT Std,Init Fwd Win Byts
+967,0.014509255066514015,Idle Mean,Idle Max,PSH Flag Cnt
+980,0.01751052960753441,Idle Mean,Idle Max,PSH Flag Cnt
+996,0.01766924001276493,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1007,0.01708436943590641,Bwd Pkt Len Max,Bwd Pkt Len Std,ECE Flag Cnt
+1016,0.05056401714682579,Init Fwd Win Byts,ACK Flag Cnt,PSH Flag Cnt
+1022,0.017664633691310883,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1039,0.04286325350403786,Init Fwd Win Byts,ACK Flag Cnt,PSH Flag Cnt
+1045,0.01833643764257431,Bwd Pkt Len Max,Bwd Pkt Len Std,Flow Byts/s
+1050,0.017683111131191254,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1069,0.01709531806409359,Bwd Pkt Len Max,Bwd Pkt Len Std,ECE Flag Cnt
+1098,0.01770501211285591,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1120,0.034581542015075684,Fwd Pkt Len Max,Fwd IAT Std,Pkt Len Max
+1153,0.03593486174941063,Idle Mean,PSH Flag Cnt,ACK Flag Cnt
+1178,0.01805666647851467,Bwd Pkt Len Max,Bwd Pkt Len Std,ECE Flag Cnt
+1193,0.04554096981883049,ACK Flag Cnt,PSH Flag Cnt,Idle Mean
+1216,0.15637803077697754,Pkt Len Min,Fwd Pkt Len Min,Protocol
+1218,0.01759026199579239,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1224,0.017663918435573578,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1228,0.018117224797606468,Bwd Pkt Len Max,Bwd Pkt Len Std,Flow Byts/s
+1230,0.016782347112894058,ECE Flag Cnt,Bwd Pkt Len Max,Bwd Pkt Len Std
+1255,0.01828668639063835,Bwd Pkt Len Max,Bwd Pkt Len Std,Flow Byts/s
+1276,0.05399870127439499,ACK Flag Cnt,PSH Flag Cnt,Idle Mean
+1357,0.01892848126590252,Flow Byts/s,ECE Flag Cnt,Bwd Pkt Len Max
+1376,0.01767338067293167,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1417,0.046293359249830246,Fwd Seg Size Min,Down/Up Ratio,Bwd IAT Std
+1439,0.017663640901446342,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1446,0.0170068871229887,ECE Flag Cnt,Bwd Pkt Len Max,Bwd Pkt Len Std
+1464,0.01744014024734497,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1474,0.02365940622985363,Idle Mean,PSH Flag Cnt,ACK Flag Cnt
+1481,0.018485315144062042,Bwd Pkt Len Max,Flow Byts/s,Bwd Pkt Len Std
+1487,0.048023298382759094,ACK Flag Cnt,PSH Flag Cnt,Init Fwd Win Byts
+1504,0.04639574885368347,ACK Flag Cnt,PSH Flag Cnt,Init Fwd Win Byts
+1523,0.055770330131053925,ACK Flag Cnt,PSH Flag Cnt,Idle Mean
+1538,0.01767435111105442,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1541,0.01768340915441513,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1542,0.018695389851927757,ECE Flag Cnt,Bwd Pkt Len Max,Flow Byts/s
+1543,0.018722277134656906,Flow Byts/s,Bwd Pkt Len Max,ECE Flag Cnt
+1555,0.04218500480055809,ACK Flag Cnt,Init Fwd Win Byts,PSH Flag Cnt
+1562,0.056755077093839645,Fwd Seg Size Min,Fwd Pkt Len Max,Bwd Pkt Len Max
+1566,0.017680522054433823,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1579,0.017637932673096657,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1590,0.017669955268502235,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1591,0.04837317019701004,Init Fwd Win Byts,ACK Flag Cnt,PSH Flag Cnt
+1597,0.041790127754211426,ACK Flag Cnt,Init Fwd Win Byts,PSH Flag Cnt
+1602,0.01856139302253723,Flow Byts/s,Bwd Pkt Len Max,ECE Flag Cnt
+1604,0.01766933500766754,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1618,0.017661146819591522,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1654,0.05696600303053856,Fwd Seg Size Min,Fwd Pkt Len Max,Bwd Pkt Len Max
+1661,0.05056685581803322,Init Fwd Win Byts,ACK Flag Cnt,PSH Flag Cnt
+1664,0.01768423616886139,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1707,0.04783004894852638,ACK Flag Cnt,PSH Flag Cnt,Init Fwd Win Byts
+1708,0.017413055524230003,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1726,0.055798813700675964,ACK Flag Cnt,PSH Flag Cnt,Idle Mean
+1786,0.018565258011221886,PSH Flag Cnt,Fwd Seg Size Min,RST Flag Cnt
+1787,0.01771276816725731,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1801,0.04185785725712776,ACK Flag Cnt,Init Fwd Win Byts,PSH Flag Cnt
+1803,0.017670506611466408,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1831,0.05752810090780258,Fwd Seg Size Min,Fwd Pkt Len Max,Bwd Pkt Len Max
+1833,0.05910109728574753,Fwd Seg Size Min,Bwd Pkt Len Max,Fwd Pkt Len Max
+1836,0.04619152471423149,ACK Flag Cnt,PSH Flag Cnt,Init Fwd Win Byts
+1840,0.01766456477344036,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1846,0.0799080953001976,Fwd Seg Size Min,Init Fwd Win Byts,Bwd IAT Std
+1859,0.04768049716949463,Init Fwd Win Byts,ACK Flag Cnt,PSH Flag Cnt
+1885,0.01831299252808094,ECE Flag Cnt,Bwd Pkt Len Max,Flow Byts/s
+1904,0.016778893768787384,Bwd Pkt Len Max,Bwd Pkt Len Std,ECE Flag Cnt
+1906,0.017662011086940765,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1919,0.01767871528863907,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1927,0.017628813162446022,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1931,0.017672671005129814,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1938,0.056857652962207794,Fwd Seg Size Min,Fwd Pkt Len Max,Bwd Pkt Len Max
+1950,0.0176775474101305,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1953,0.01767692156136036,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1980,0.01767958700656891,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+1983,0.06448403000831604,PSH Flag Cnt,Init Fwd Win Byts,Idle Mean
+2008,0.05772961676120758,Fwd Seg Size Min,Bwd Pkt Len Max,Fwd Pkt Len Max
+2055,0.06463468074798584,PSH Flag Cnt,Init Fwd Win Byts,Idle Mean
+2066,0.0176840852946043,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2078,0.017711130902171135,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2093,0.01767975650727749,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2094,0.056784965097904205,Fwd Seg Size Min,Fwd Pkt Len Max,Bwd Pkt Len Max
+2133,0.026327529922127724,Idle Mean,PSH Flag Cnt,ACK Flag Cnt
+2176,0.01735476776957512,Bwd Pkt Len Max,Bwd Pkt Len Std,ECE Flag Cnt
+2186,0.04602201655507088,Init Fwd Win Byts,ACK Flag Cnt,PSH Flag Cnt
+2218,0.017435135319828987,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2231,0.017673110589385033,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2248,0.05665449798107147,Fwd Seg Size Min,Fwd Pkt Len Max,Bwd Pkt Len Max
+2254,0.01768467202782631,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2264,0.017678100615739822,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2267,0.05182614177465439,Init Fwd Win Byts,ACK Flag Cnt,PSH Flag Cnt
+2277,0.03172602504491806,ACK Flag Cnt,Idle Mean,PSH Flag Cnt
+2285,0.01762307994067669,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2341,0.017420358955860138,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2357,0.026324832811951637,Idle Mean,PSH Flag Cnt,ACK Flag Cnt
+2361,0.0441887266933918,ACK Flag Cnt,PSH Flag Cnt,Init Fwd Win Byts
+2382,0.05635324865579605,Fwd Seg Size Min,Bwd Pkt Len Max,Fwd Pkt Len Max
+2389,422.9392395019531,Subflow Fwd Pkts,Fwd Header Len,Tot Fwd Pkts
+2409,0.017684752121567726,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2421,0.017680993303656578,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2426,0.05237998068332672,ACK Flag Cnt,PSH Flag Cnt,Idle Mean
+2438,0.05689127370715141,Fwd Seg Size Min,Fwd Pkt Len Max,Bwd Pkt Len Max
+2440,0.017671436071395874,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2444,0.04291374236345291,ACK Flag Cnt,PSH Flag Cnt,Init Fwd Win Byts
+2466,0.017641650512814522,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2469,0.04508886858820915,ACK Flag Cnt,PSH Flag Cnt,Init Fwd Win Byts
+2486,0.018553201109170914,Flow Byts/s,Bwd Pkt Len Max,ECE Flag Cnt
+2487,0.023670993745326996,Idle Mean,PSH Flag Cnt,ACK Flag Cnt
+2489,0.04890698939561844,Init Fwd Win Byts,ACK Flag Cnt,PSH Flag Cnt
+2521,0.08095235377550125,Init Fwd Win Byts,Fwd Seg Size Min,Down/Up Ratio
+2525,0.01764804497361183,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2534,0.017682809382677078,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2542,0.017648151144385338,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2607,0.05787369981408119,Fwd Seg Size Min,Bwd Pkt Len Max,Fwd Pkt Len Max
+2618,0.017684636637568474,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2623,0.017671963199973106,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2624,0.01766221597790718,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2627,0.017711404711008072,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2656,0.017700040712952614,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2662,0.01770881563425064,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2671,0.017684491351246834,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2674,0.01698935218155384,ECE Flag Cnt,Bwd Pkt Len Max,Bwd Pkt Len Std
+2679,0.04266009107232094,Init Fwd Win Byts,ACK Flag Cnt,PSH Flag Cnt
+2680,0.017701437696814537,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2715,0.017667928710579872,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2777,0.017413226887583733,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2801,0.017634503543376923,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2807,0.01764596626162529,PSH Flag Cnt,Fwd Seg Size Min,Down/Up Ratio
+2809,0.0498921163380146,ACK Flag Cnt,PSH Flag Cnt,Idle Mean
